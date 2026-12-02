@@ -1,7 +1,14 @@
 {
-"updated": "2026-11-30",
+"updated": "2026-12-02",
 "gameVersion": "4.10.3",
 "rmc": [
+{
+"n": "Admin - Dudley & Daughters",
+"w": "Terminus",
+"s": "Pyro",
+"m": 7700,
+"u": "01/12"
+},
 {
 "n": "Admin - Gaslight",
 "w": "Pyro V",
@@ -10,46 +17,39 @@
 "u": "30/11"
 },
 {
-"n": "Admin - Patch City",
-"w": "Bloom",
-"s": "Pyro",
-"m": 7700,
-"u": "29/11"
-},
-{
-"n": "Admin - Rod's Fuel 'N Supplies",
+"n": "Admin - Rat's Nest",
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "29/11"
+"u": "01/12"
 },
 {
 "n": "Ashland",
 "w": "Ignis",
 "s": "Pyro",
 "m": 7700,
-"u": "18/11"
+"u": "01/12"
 },
 {
 "n": "Fallow Field",
 "w": "Pyro IV",
 "s": "Pyro",
 "m": 7700,
-"u": "18/11"
+"u": "01/12"
 },
 {
 "n": "Last Landings",
 "w": "Terminus",
 "s": "Pyro",
 "m": 7700,
-"u": "16/11"
+"u": "02/12"
 },
 {
 "n": "Rustville",
 "w": "Pyro I",
 "s": "Pyro",
 "m": 7700,
-"u": "15/11"
+"u": "01/12"
 },
 {
 "n": "The Golden Riviera",
@@ -59,11 +59,11 @@
 "u": "21/11"
 },
 {
-"n": "Admin - Dudley & Daughters",
-"w": "Terminus",
+"n": "Admin - Rod's Fuel 'N Supplies",
+"w": "Pyro V",
 "s": "Pyro",
 "m": 7600,
-"u": "24/11"
+"u": "02/12"
 },
 {
 "n": "Admin - Endgame",
@@ -87,13 +87,6 @@
 "u": "28/11"
 },
 {
-"n": "Admin - Rat's Nest",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7300,
-"u": "29/11"
-},
-{
 "n": "Admin - GrimHEX",
 "w": "Yela",
 "s": "Stanton",
@@ -108,11 +101,18 @@
 "u": "29/11"
 },
 {
+"n": "Admin - Patch City",
+"w": "Bloom",
+"s": "Pyro",
+"m": 7100,
+"u": "02/12"
+},
+{
 "n": "Admin - Pyro Gateway (Nyx)",
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 7100,
-"u": "29/11"
+"u": "01/12"
 },
 {
 "n": "Admin - Starlight Service",
@@ -154,7 +154,7 @@
 "w": "Delamar",
 "s": "Nyx",
 "m": 6000,
-"u": "29/11"
+"u": "01/12"
 },
 {
 "n": "TDD - Trade and Development Division - Area 18",
@@ -182,23 +182,30 @@
 "w": "Daymar",
 "s": "Stanton",
 "m": 5500,
-"u": "17/11"
+"u": "01/12"
 },
 {
 "n": "Devlin Scrap and Salvage",
 "w": "Euterpe",
 "s": "Stanton",
 "m": 5000,
-"u": "17/11"
+"u": "02/12"
 }
 ],
 "cm": [
+{
+"n": "Admin - HUR-L4",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "01/12"
+},
 {
 "n": "Admin - ARC-L1",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "28/11"
+"u": "02/12"
 },
 {
 "n": "Admin - ARC-L3",
@@ -226,35 +233,28 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "29/11"
+"u": "30/11"
 },
 {
 "n": "Admin - HUR-L1",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "30/11"
+"u": "01/12"
 },
 {
 "n": "Admin - HUR-L3",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "28/11"
-},
-{
-"n": "Admin - HUR-L4",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "30/11"
+"u": "01/12"
 },
 {
 "n": "Admin - MIC-L1",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "29/11"
+"u": "01/12"
 },
 {
 "n": "Admin - MIC-L2",
@@ -278,37 +278,16 @@
 "u": "29/11"
 },
 {
-"n": "Admin - Megumi Refueling",
-"w": "Terminus",
-"s": "Pyro",
-"m": 12000,
-"u": "29/11"
-},
-{
 "n": "Admin - Port Tressler",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "29/11"
-},
-{
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
-"m": 12000,
-"u": "23/11"
+"u": "01/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
 "w": "Stanton Gateway (Pyro system)",
 "s": "Pyro",
-"m": 12000,
-"u": "30/11"
-},
-{
-"n": "Admin - Terra Gateway (Stanton)",
-"w": "Terra Gateway (Stanton system)",
-"s": "Stanton",
 "m": 12000,
 "u": "30/11"
 },
@@ -376,6 +355,13 @@
 "u": "28/11"
 },
 {
+"n": "Admin - Megumi Refueling",
+"w": "Terminus",
+"s": "Pyro",
+"m": 11000,
+"u": "02/12"
+},
+{
 "n": "Admin - Orbituary",
 "w": "Bloom",
 "s": "Pyro",
@@ -387,7 +373,14 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 11000,
-"u": "29/11"
+"u": "01/12"
+},
+{
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "02/12"
 },
 {
 "n": "Admin - Ruin Station",
@@ -395,6 +388,13 @@
 "s": "Pyro",
 "m": 11000,
 "u": "29/11"
+},
+{
+"n": "Admin - Terra Gateway (Stanton)",
+"w": "Terra Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "01/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
