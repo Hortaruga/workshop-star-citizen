@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -22,6 +22,13 @@
 "s": "Pyro",
 "m": 7700,
 "u": "01/12"
+},
+{
+"n": "Admin - Starlight Service",
+"w": "Bloom",
+"s": "Pyro",
+"m": 7700,
+"u": "02/12"
 },
 {
 "n": "Ashland",
@@ -56,7 +63,7 @@
 "w": "Bloom",
 "s": "Pyro",
 "m": 7700,
-"u": "21/11"
+"u": "02/12"
 },
 {
 "n": "Admin - Rod's Fuel 'N Supplies",
@@ -112,14 +119,7 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 7100,
-"u": "01/12"
-},
-{
-"n": "Admin - Starlight Service",
-"w": "Bloom",
-"s": "Pyro",
-"m": 7100,
-"u": "25/11"
+"u": "03/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -168,7 +168,7 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 6000,
-"u": "28/11"
+"u": "02/12"
 },
 {
 "n": "Maintenance Room - CRU-L5",
@@ -199,6 +199,13 @@
 "s": "Stanton",
 "m": 13000,
 "u": "01/12"
+},
+{
+"n": "Admin - MIC-L2",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 13000,
+"u": "02/12"
 },
 {
 "n": "Admin - ARC-L1",
@@ -233,14 +240,14 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "30/11"
+"u": "02/12"
 },
 {
 "n": "Admin - HUR-L1",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "01/12"
+"u": "02/12"
 },
 {
 "n": "Admin - HUR-L3",
@@ -257,18 +264,11 @@
 "u": "01/12"
 },
 {
-"n": "Admin - MIC-L2",
-"w": "MicroTech",
-"s": "Stanton",
-"m": 12000,
-"u": "26/11"
-},
-{
 "n": "Admin - MIC-L4",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "30/11"
+"u": "02/12"
 },
 {
 "n": "Admin - MIC-L5",
@@ -282,7 +282,14 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "01/12"
+"u": "02/12"
+},
+{
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 12000,
+"u": "02/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
@@ -338,7 +345,7 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "28/11"
+"u": "02/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -373,14 +380,7 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 11000,
-"u": "01/12"
-},
-{
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
-"m": 11000,
-"u": "02/12"
+"u": "03/12"
 },
 {
 "n": "Admin - Ruin Station",
@@ -394,7 +394,7 @@
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 11000,
-"u": "01/12"
+"u": "02/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
