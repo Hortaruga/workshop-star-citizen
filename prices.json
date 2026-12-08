@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -42,7 +42,14 @@
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "05/12"
+"u": "06/12"
+},
+{
+"n": "Admin - Starlight Service",
+"w": "Bloom",
+"s": "Pyro",
+"m": 7700,
+"u": "08/12"
 },
 {
 "n": "Ashland",
@@ -70,7 +77,7 @@
 "w": "Pyro I",
 "s": "Pyro",
 "m": 7700,
-"u": "01/12"
+"u": "08/12"
 },
 {
 "n": "The Golden Riviera",
@@ -84,13 +91,6 @@
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7600,
-"u": "07/12"
-},
-{
-"n": "Admin - Starlight Service",
-"w": "Bloom",
-"s": "Pyro",
-"m": 7500,
 "u": "07/12"
 },
 {
@@ -147,7 +147,7 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 6000,
-"u": "04/12"
+"u": "06/12"
 },
 {
 "n": "Levski",
@@ -161,7 +161,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 6000,
-"u": "06/12"
+"u": "08/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
@@ -189,7 +189,7 @@
 "w": "Euterpe",
 "s": "Stanton",
 "m": 5000,
-"u": "04/12"
+"u": "08/12"
 }
 ],
 "cm": [
@@ -199,6 +199,13 @@
 "s": "Stanton",
 "m": 13000,
 "u": "07/12"
+},
+{
+"n": "Admin - HUR-L3",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "08/12"
 },
 {
 "n": "Admin - ARC-L1",
@@ -236,13 +243,6 @@
 "u": "06/12"
 },
 {
-"n": "Admin - HUR-L3",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "01/12"
-},
-{
 "n": "Admin - HUR-L4",
 "w": "Hurston",
 "s": "Stanton",
@@ -275,33 +275,19 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "04/12"
+"u": "07/12"
 },
 {
 "n": "Admin - Port Tressler",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "07/12"
-},
-{
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
-"m": 12000,
-"u": "07/12"
+"u": "08/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
 "w": "Stanton Gateway (Pyro system)",
 "s": "Pyro",
-"m": 12000,
-"u": "07/12"
-},
-{
-"n": "Admin - Terra Gateway (Stanton)",
-"w": "Terra Gateway (Stanton system)",
-"s": "Stanton",
 "m": 12000,
 "u": "07/12"
 },
@@ -338,7 +324,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "06/12"
+"u": "07/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -380,7 +366,7 @@
 "w": "Bloom",
 "s": "Pyro",
 "m": 11000,
-"u": "05/12"
+"u": "07/12"
 },
 {
 "n": "Admin - Pyro Gateway (Nyx)",
@@ -390,11 +376,25 @@
 "u": "07/12"
 },
 {
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "08/12"
+},
+{
 "n": "Admin - Ruin Station",
 "w": "Terminus",
 "s": "Pyro",
 "m": 11000,
 "u": "06/12"
+},
+{
+"n": "Admin - Terra Gateway (Stanton)",
+"w": "Terra Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "08/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
