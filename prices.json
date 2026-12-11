@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-11",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -21,7 +21,7 @@
 "w": "Pyro IV",
 "s": "Pyro",
 "m": 7700,
-"u": "06/12"
+"u": "09/12"
 },
 {
 "n": "Admin - Patch City",
@@ -97,8 +97,8 @@
 "n": "Terra Mills Hydrofarm",
 "w": "Cellin",
 "s": "Stanton",
-"m": 7497,
-"u": "06/12"
+"m": 7400,
+"u": "10/12"
 },
 {
 "n": "Admin - GrimHEX",
@@ -194,18 +194,18 @@
 ],
 "cm": [
 {
-"n": "Admin - ARC-L3",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 13000,
-"u": "07/12"
-},
-{
-"n": "Admin - HUR-L3",
+"n": "Admin - HUR-L4",
 "w": "Hurston",
 "s": "Stanton",
 "m": 13000,
-"u": "08/12"
+"u": "10/12"
+},
+{
+"n": "TDD - Trade and Development Division - Area 18",
+"w": "ArcCorp",
+"s": "Stanton",
+"m": 12654,
+"u": "10/12"
 },
 {
 "n": "Admin - ARC-L1",
@@ -215,11 +215,18 @@
 "u": "07/12"
 },
 {
+"n": "Admin - ARC-L3",
+"w": "ArcCorp",
+"s": "Stanton",
+"m": 12000,
+"u": "10/12"
+},
+{
 "n": "Admin - ARC-L4",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "07/12"
+"u": "10/12"
 },
 {
 "n": "Admin - CRU-L4",
@@ -243,11 +250,11 @@
 "u": "06/12"
 },
 {
-"n": "Admin - HUR-L4",
+"n": "Admin - HUR-L3",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "07/12"
+"u": "10/12"
 },
 {
 "n": "Admin - MIC-L1",
@@ -292,6 +299,13 @@
 "u": "07/12"
 },
 {
+"n": "Admin - Terra Gateway (Stanton)",
+"w": "Terra Gateway (Stanton system)",
+"s": "Stanton",
+"m": 12000,
+"u": "10/12"
+},
+{
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
@@ -318,13 +332,6 @@
 "s": "Stanton",
 "m": 12000,
 "u": "06/12"
-},
-{
-"n": "TDD - Trade and Development Division - Area 18",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 12000,
-"u": "08/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -388,13 +395,6 @@
 "s": "Pyro",
 "m": 11000,
 "u": "06/12"
-},
-{
-"n": "Admin - Terra Gateway (Stanton)",
-"w": "Terra Gateway (Stanton system)",
-"s": "Stanton",
-"m": 11000,
-"u": "08/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
