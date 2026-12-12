@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -105,7 +105,7 @@
 "w": "Yela",
 "s": "Stanton",
 "m": 7200,
-"u": "07/12"
+"u": "11/12"
 },
 {
 "n": "Admin - Ruin Station",
@@ -126,7 +126,7 @@
 "w": "Crusader",
 "s": "Stanton",
 "m": 7100,
-"u": "06/12"
+"u": "11/12"
 },
 {
 "n": "Samson & Son's Salvage Center",
@@ -143,18 +143,18 @@
 "u": "29/11"
 },
 {
+"n": "Levski",
+"w": "Delamar",
+"s": "Nyx",
+"m": 6100,
+"u": "11/12"
+},
+{
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
 "m": 6000,
 "u": "06/12"
-},
-{
-"n": "Levski",
-"w": "Delamar",
-"s": "Nyx",
-"m": 6000,
-"u": "07/12"
 },
 {
 "n": "TDD - Trade and Development Division - Area 18",
@@ -193,6 +193,13 @@
 }
 ],
 "cm": [
+{
+"n": "Admin - Everus Harbor",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "11/12"
+},
 {
 "n": "Admin - HUR-L4",
 "w": "Hurston",
@@ -233,14 +240,7 @@
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "05/12"
-},
-{
-"n": "Admin - Everus Harbor",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "09/12"
+"u": "11/12"
 },
 {
 "n": "Admin - HUR-L1",
@@ -303,7 +303,7 @@
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "10/12"
+"u": "11/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
@@ -338,7 +338,7 @@
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "06/12"
+"u": "11/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
@@ -359,7 +359,7 @@
 "w": "Yela",
 "s": "Stanton",
 "m": 11000,
-"u": "07/12"
+"u": "11/12"
 },
 {
 "n": "Admin - Megumi Refueling",
