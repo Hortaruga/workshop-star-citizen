@@ -1,13 +1,13 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-15",
 "gameVersion": "4.10.3",
 "rmc": [
 {
 "n": "Seer's Canyon",
 "w": "Vatra",
 "s": "Pyro",
-"m": 8300,
-"u": "02/12"
+"m": 8500,
+"u": "14/12"
 },
 {
 "n": "Admin - Endgame",
@@ -15,6 +15,13 @@
 "s": "Pyro",
 "m": 7700,
 "u": "13/12"
+},
+{
+"n": "Admin - Gaslight",
+"w": "Pyro V",
+"s": "Pyro",
+"m": 7700,
+"u": "14/12"
 },
 {
 "n": "Admin - Patch City",
@@ -42,7 +49,7 @@
 "w": "Bloom",
 "s": "Pyro",
 "m": 7700,
-"u": "09/12"
+"u": "14/12"
 },
 {
 "n": "Ashland",
@@ -85,13 +92,6 @@
 "s": "Pyro",
 "m": 7600,
 "u": "12/12"
-},
-{
-"n": "Admin - Gaslight",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7600,
-"u": "07/12"
 },
 {
 "n": "Terra Mills Hydrofarm",
@@ -140,14 +140,14 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 6200,
-"u": "29/11"
+"u": "14/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
 "m": 6000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Levski",
@@ -161,7 +161,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 6000,
-"u": "08/12"
+"u": "13/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
@@ -182,7 +182,7 @@
 "w": "Daymar",
 "s": "Stanton",
 "m": 5500,
-"u": "01/12"
+"u": "14/12"
 },
 {
 "n": "Devlin Scrap and Salvage",
@@ -194,11 +194,18 @@
 ],
 "cm": [
 {
-"n": "Admin - MIC-L5",
+"n": "Admin - HUR-L3",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "15/12"
+},
+{
+"n": "Admin - MIC-L4",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 13000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - ARC-L1",
@@ -219,14 +226,14 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - CRU-L4",
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -247,14 +254,7 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "06/12"
-},
-{
-"n": "Admin - HUR-L3",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "08/12"
+"u": "14/12"
 },
 {
 "n": "Admin - HUR-L4",
@@ -278,11 +278,11 @@
 "u": "06/12"
 },
 {
-"n": "Admin - MIC-L4",
+"n": "Admin - MIC-L5",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - Orbituary",
@@ -296,14 +296,14 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - Pyro Gateway (Stanton)",
 "w": "Pyro Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
@@ -317,21 +317,21 @@
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "14/12"
 },
 {
 "n": "Rust - Dunboro",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "02/12"
+"u": "14/12"
 },
 {
 "n": "Rust - Pickers Field",
@@ -401,7 +401,7 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 10000,
-"u": "29/11"
+"u": "14/12"
 },
 {
 "n": "Maintenance Room - CRU-L5",
