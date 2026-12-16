@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -194,8 +194,8 @@
 ],
 "cm": [
 {
-"n": "Admin - HUR-L3",
-"w": "Hurston",
+"n": "Admin - ARC-L3",
+"w": "ArcCorp",
 "s": "Stanton",
 "m": 13000,
 "u": "15/12"
@@ -208,32 +208,32 @@
 "u": "14/12"
 },
 {
+"n": "Admin - Port Tressler",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 13000,
+"u": "15/12"
+},
+{
 "n": "Admin - ARC-L1",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
-},
-{
-"n": "Admin - ARC-L3",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 12000,
-"u": "13/12"
+"u": "15/12"
 },
 {
 "n": "Admin - ARC-L4",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "14/12"
+"u": "15/12"
 },
 {
 "n": "Admin - CRU-L4",
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "14/12"
+"u": "15/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -255,6 +255,13 @@
 "s": "Stanton",
 "m": 12000,
 "u": "14/12"
+},
+{
+"n": "Admin - HUR-L3",
+"w": "Hurston",
+"s": "Stanton",
+"m": 12000,
+"u": "15/12"
 },
 {
 "n": "Admin - HUR-L4",
@@ -292,13 +299,6 @@
 "u": "13/12"
 },
 {
-"n": "Admin - Port Tressler",
-"w": "MicroTech",
-"s": "Stanton",
-"m": 12000,
-"u": "14/12"
-},
-{
 "n": "Admin - Pyro Gateway (Stanton)",
 "w": "Pyro Gateway (Stanton system)",
 "s": "Stanton",
@@ -310,14 +310,14 @@
 "w": "Stanton Gateway (Pyro system)",
 "s": "Pyro",
 "m": 12000,
-"u": "07/12"
+"u": "16/12"
 },
 {
 "n": "Admin - Terra Gateway (Stanton)",
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "14/12"
+"u": "15/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
