@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -35,14 +35,14 @@
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "13/12"
+"u": "17/12"
 },
 {
 "n": "Admin - Rod's Fuel 'N Supplies",
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "16/12"
+"u": "17/12"
 },
 {
 "n": "Admin - Starlight Service",
@@ -119,7 +119,7 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 7100,
-"u": "15/12"
+"u": "16/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -219,7 +219,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "16/12"
+"u": "17/12"
 },
 {
 "n": "Admin - ARC-L4",
@@ -313,13 +313,6 @@
 "u": "16/12"
 },
 {
-"n": "Admin - Terra Gateway (Stanton)",
-"w": "Terra Gateway (Stanton system)",
-"s": "Stanton",
-"m": 12000,
-"u": "15/12"
-},
-{
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
@@ -387,7 +380,7 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 11000,
-"u": "15/12"
+"u": "16/12"
 },
 {
 "n": "Admin - Ruin Station",
@@ -395,6 +388,13 @@
 "s": "Pyro",
 "m": 11000,
 "u": "12/12"
+},
+{
+"n": "Admin - Terra Gateway (Stanton)",
+"w": "Terra Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "16/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
