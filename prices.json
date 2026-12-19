@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "gameVersion": "4.10.3",
 "rmc": [
 {
@@ -8,6 +8,13 @@
 "s": "Pyro",
 "m": 8500,
 "u": "14/12"
+},
+{
+"n": "Terra Mills Hydrofarm",
+"w": "Cellin",
+"s": "Stanton",
+"m": 8000,
+"u": "19/12"
 },
 {
 "n": "Admin - Dudley & Daughters",
@@ -87,13 +94,6 @@
 "u": "12/12"
 },
 {
-"n": "Terra Mills Hydrofarm",
-"w": "Cellin",
-"s": "Stanton",
-"m": 7500,
-"u": "12/12"
-},
-{
 "n": "Admin - Patch City",
 "w": "Bloom",
 "s": "Pyro",
@@ -119,14 +119,14 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 7100,
-"u": "16/12"
+"u": "18/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
 "w": "Crusader",
 "s": "Stanton",
 "m": 7100,
-"u": "13/12"
+"u": "19/12"
 },
 {
 "n": "Levski",
@@ -161,7 +161,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 6000,
-"u": "13/12"
+"u": "19/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
@@ -194,6 +194,13 @@
 ],
 "cm": [
 {
+"n": "Admin - ARC-L4",
+"w": "ArcCorp",
+"s": "Stanton",
+"m": 15000,
+"u": "19/12"
+},
+{
 "n": "Admin - ARC-L3",
 "w": "ArcCorp",
 "s": "Stanton",
@@ -205,7 +212,42 @@
 "w": "Crusader",
 "s": "Stanton",
 "m": 13000,
+"u": "19/12"
+},
+{
+"n": "Admin - Everus Harbor",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "19/12"
+},
+{
+"n": "Admin - HUR-L3",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "19/12"
+},
+{
+"n": "Admin - HUR-L4",
+"w": "Hurston",
+"s": "Stanton",
+"m": 13000,
+"u": "19/12"
+},
+{
+"n": "Admin - MIC-L1",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 13000,
 "u": "18/12"
+},
+{
+"n": "Admin - MIC-L2",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 13000,
+"u": "19/12"
 },
 {
 "n": "Admin - MIC-L4",
@@ -226,21 +268,14 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 13000,
-"u": "17/12"
+"u": "19/12"
 },
 {
 "n": "Admin - ARC-L1",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "17/12"
-},
-{
-"n": "Admin - ARC-L4",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 12000,
-"u": "17/12"
+"u": "18/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -250,46 +285,11 @@
 "u": "17/12"
 },
 {
-"n": "Admin - Everus Harbor",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "15/12"
-},
-{
 "n": "Admin - HUR-L1",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "14/12"
-},
-{
-"n": "Admin - HUR-L3",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "15/12"
-},
-{
-"n": "Admin - HUR-L4",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "17/12"
-},
-{
-"n": "Admin - MIC-L1",
-"w": "MicroTech",
-"s": "Stanton",
-"m": 12000,
-"u": "13/12"
-},
-{
-"n": "Admin - MIC-L2",
-"w": "MicroTech",
-"s": "Stanton",
-"m": 12000,
-"u": "06/12"
+"u": "18/12"
 },
 {
 "n": "Admin - Orbituary",
@@ -297,13 +297,6 @@
 "s": "Pyro",
 "m": 12000,
 "u": "13/12"
-},
-{
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
-"m": 12000,
-"u": "17/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
@@ -317,7 +310,7 @@
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "17/12"
+"u": "19/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
@@ -345,21 +338,21 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "06/12"
+"u": "18/12"
 },
 {
 "n": "TDD - Trade and Development Division - Area 18",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "19/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "13/12"
+"u": "19/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
@@ -387,7 +380,14 @@
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 11000,
-"u": "16/12"
+"u": "18/12"
+},
+{
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "18/12"
 },
 {
 "n": "Admin - Ruin Station",
