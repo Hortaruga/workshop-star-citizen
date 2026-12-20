@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-19",
-"gameVersion": "4.10.3",
+"updated": "2026-12-20",
+"gameVersion": "5.0.0",
 "rmc": [
 {
 "n": "Seer's Canyon",
@@ -8,13 +8,6 @@
 "s": "Pyro",
 "m": 8500,
 "u": "14/12"
-},
-{
-"n": "Terra Mills Hydrofarm",
-"w": "Cellin",
-"s": "Stanton",
-"m": 8000,
-"u": "19/12"
 },
 {
 "n": "Admin - Dudley & Daughters",
@@ -35,21 +28,7 @@
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "14/12"
-},
-{
-"n": "Admin - Rat's Nest",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7700,
-"u": "17/12"
-},
-{
-"n": "Admin - Rod's Fuel 'N Supplies",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7700,
-"u": "17/12"
+"u": "20/12"
 },
 {
 "n": "Admin - Starlight Service",
@@ -77,7 +56,7 @@
 "w": "Terminus",
 "s": "Pyro",
 "m": 7700,
-"u": "04/12"
+"u": "20/12"
 },
 {
 "n": "Rustville",
@@ -94,6 +73,27 @@
 "u": "12/12"
 },
 {
+"n": "Admin - Rat's Nest",
+"w": "Pyro V",
+"s": "Pyro",
+"m": 7600,
+"u": "20/12"
+},
+{
+"n": "Admin - Rod's Fuel 'N Supplies",
+"w": "Pyro V",
+"s": "Pyro",
+"m": 7600,
+"u": "19/12"
+},
+{
+"n": "Terra Mills Hydrofarm",
+"w": "Cellin",
+"s": "Stanton",
+"m": 7600,
+"u": "19/12"
+},
+{
 "n": "Admin - Patch City",
 "w": "Bloom",
 "s": "Pyro",
@@ -105,7 +105,7 @@
 "w": "Yela",
 "s": "Stanton",
 "m": 7200,
-"u": "11/12"
+"u": "19/12"
 },
 {
 "n": "Admin - Ruin Station",
@@ -129,18 +129,11 @@
 "u": "19/12"
 },
 {
-"n": "Levski",
-"w": "Delamar",
-"s": "Nyx",
-"m": 6500,
-"u": "18/12"
-},
-{
 "n": "Samson & Son's Salvage Center",
 "w": "Wala",
 "s": "Stanton",
 "m": 6400,
-"u": "06/12"
+"u": "20/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
@@ -154,21 +147,28 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 6000,
-"u": "16/12"
+"u": "19/12"
+},
+{
+"n": "Levski",
+"w": "Delamar",
+"s": "Nyx",
+"m": 6000,
+"u": "19/12"
 },
 {
 "n": "TDD - Trade and Development Division - Area 18",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 6000,
-"u": "19/12"
+"u": "20/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 6000,
-"u": "16/12"
+"u": "19/12"
 },
 {
 "n": "Maintenance Room - CRU-L5",
@@ -189,51 +189,16 @@
 "w": "Euterpe",
 "s": "Stanton",
 "m": 5000,
-"u": "12/12"
+"u": "19/12"
 }
 ],
 "cm": [
-{
-"n": "Admin - ARC-L4",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 15000,
-"u": "19/12"
-},
-{
-"n": "Admin - ARC-L3",
-"w": "ArcCorp",
-"s": "Stanton",
-"m": 13000,
-"u": "15/12"
-},
-{
-"n": "Admin - CRU-L4",
-"w": "Crusader",
-"s": "Stanton",
-"m": 13000,
-"u": "19/12"
-},
-{
-"n": "Admin - Everus Harbor",
-"w": "Hurston",
-"s": "Stanton",
-"m": 13000,
-"u": "19/12"
-},
-{
-"n": "Admin - HUR-L3",
-"w": "Hurston",
-"s": "Stanton",
-"m": 13000,
-"u": "19/12"
-},
 {
 "n": "Admin - HUR-L4",
 "w": "Hurston",
 "s": "Stanton",
 "m": 13000,
-"u": "19/12"
+"u": "20/12"
 },
 {
 "n": "Admin - MIC-L1",
@@ -243,25 +208,18 @@
 "u": "18/12"
 },
 {
-"n": "Admin - MIC-L2",
-"w": "MicroTech",
-"s": "Stanton",
-"m": 13000,
-"u": "19/12"
-},
-{
 "n": "Admin - MIC-L4",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 13000,
-"u": "14/12"
+"u": "20/12"
 },
 {
 "n": "Admin - MIC-L5",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 13000,
-"u": "16/12"
+"u": "20/12"
 },
 {
 "n": "Admin - Port Tressler",
@@ -275,7 +233,28 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "18/12"
+"u": "20/12"
+},
+{
+"n": "Admin - ARC-L3",
+"w": "ArcCorp",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
+},
+{
+"n": "Admin - ARC-L4",
+"w": "ArcCorp",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
+},
+{
+"n": "Admin - CRU-L4",
+"w": "Crusader",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -285,39 +264,67 @@
 "u": "17/12"
 },
 {
+"n": "Admin - Everus Harbor",
+"w": "Hurston",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
+},
+{
 "n": "Admin - HUR-L1",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "18/12"
+"u": "19/12"
+},
+{
+"n": "Admin - HUR-L3",
+"w": "Hurston",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
+},
+{
+"n": "Admin - MIC-L2",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
 },
 {
 "n": "Admin - Orbituary",
 "w": "Bloom",
 "s": "Pyro",
 "m": 12000,
-"u": "13/12"
+"u": "19/12"
+},
+{
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 12000,
+"u": "20/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
 "w": "Stanton Gateway (Pyro system)",
 "s": "Pyro",
 "m": 12000,
-"u": "16/12"
+"u": "20/12"
 },
 {
 "n": "Admin - Terra Gateway (Stanton)",
 "w": "Terra Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "19/12"
+"u": "20/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "17/12"
+"u": "19/12"
 },
 {
 "n": "Rust - Dunboro",
@@ -345,7 +352,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "19/12"
+"u": "20/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -359,14 +366,14 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "16/12"
+"u": "20/12"
 },
 {
 "n": "Admin - GrimHEX",
 "w": "Yela",
 "s": "Stanton",
 "m": 11000,
-"u": "11/12"
+"u": "19/12"
 },
 {
 "n": "Admin - Megumi Refueling",
@@ -379,13 +386,6 @@
 "n": "Admin - Pyro Gateway (Nyx)",
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
-"m": 11000,
-"u": "18/12"
-},
-{
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
 "m": 11000,
 "u": "18/12"
 },
