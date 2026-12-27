@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "gameVersion": "5.0.0",
 "rmc": [
 {
@@ -10,18 +10,32 @@
 "u": "23/12"
 },
 {
+"n": "Terra Mills Hydrofarm",
+"w": "Cellin",
+"s": "Stanton",
+"m": 7900,
+"u": "24/12"
+},
+{
+"n": "Admin - Dudley & Daughters",
+"w": "Terminus",
+"s": "Pyro",
+"m": 7700,
+"u": "27/12"
+},
+{
 "n": "Admin - Endgame",
 "w": "Pyro IV",
 "s": "Pyro",
 "m": 7700,
-"u": "24/12"
+"u": "27/12"
 },
 {
 "n": "Admin - Gaslight",
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "24/12"
+"u": "27/12"
 },
 {
 "n": "Admin - Patch City",
@@ -36,20 +50,6 @@
 "s": "Pyro",
 "m": 7700,
 "u": "24/12"
-},
-{
-"n": "Admin - Rod's Fuel 'N Supplies",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7700,
-"u": "24/12"
-},
-{
-"n": "Admin - Starlight Service",
-"w": "Bloom",
-"s": "Pyro",
-"m": 7700,
-"u": "26/12"
 },
 {
 "n": "Ashland",
@@ -77,11 +77,11 @@
 "w": "Bloom",
 "s": "Pyro",
 "m": 7700,
-"u": "24/12"
+"u": "26/12"
 },
 {
-"n": "Admin - Dudley & Daughters",
-"w": "Terminus",
+"n": "Admin - Starlight Service",
+"w": "Bloom",
 "s": "Pyro",
 "m": 7600,
 "u": "26/12"
@@ -94,11 +94,11 @@
 "u": "20/12"
 },
 {
-"n": "Terra Mills Hydrofarm",
-"w": "Cellin",
-"s": "Stanton",
-"m": 7400,
-"u": "24/12"
+"n": "Admin - Rod's Fuel 'N Supplies",
+"w": "Pyro V",
+"s": "Pyro",
+"m": 7300,
+"u": "25/12"
 },
 {
 "n": "Admin - GrimHEX",
@@ -161,14 +161,14 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 6000,
-"u": "26/12"
+"u": "24/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 6000,
-"u": "25/12"
+"u": "27/12"
 },
 {
 "n": "Maintenance Room - CRU-L5",
@@ -198,14 +198,14 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 13000,
-"u": "25/12"
+"u": "27/12"
 },
 {
-"n": "Admin - MIC-L2",
-"w": "MicroTech",
+"n": "Admin - HUR-L4",
+"w": "Hurston",
 "s": "Stanton",
 "m": 13000,
-"u": "26/12"
+"u": "27/12"
 },
 {
 "n": "Admin - MIC-L4",
@@ -219,21 +219,21 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "23/12"
+"u": "27/12"
 },
 {
 "n": "Admin - ARC-L3",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "25/12"
+"u": "27/12"
 },
 {
 "n": "Admin - ARC-L4",
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "26/12"
+"u": "27/12"
 },
 {
 "n": "Admin - CRU-L4",
@@ -247,7 +247,7 @@
 "w": "Hurston",
 "s": "Stanton",
 "m": 12000,
-"u": "26/12"
+"u": "27/12"
 },
 {
 "n": "Admin - HUR-L3",
@@ -257,18 +257,18 @@
 "u": "22/12"
 },
 {
-"n": "Admin - HUR-L4",
-"w": "Hurston",
-"s": "Stanton",
-"m": 12000,
-"u": "26/12"
-},
-{
 "n": "Admin - MIC-L1",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
 "u": "24/12"
+},
+{
+"n": "Admin - MIC-L2",
+"w": "MicroTech",
+"s": "Stanton",
+"m": 12000,
+"u": "27/12"
 },
 {
 "n": "Admin - MIC-L5",
@@ -282,28 +282,21 @@
 "w": "Terminus",
 "s": "Pyro",
 "m": 12000,
-"u": "24/12"
+"u": "26/12"
 },
 {
 "n": "Admin - Port Tressler",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "26/12"
+"u": "27/12"
 },
 {
-"n": "Admin - Pyro Gateway (Stanton)",
-"w": "Pyro Gateway (Stanton system)",
-"s": "Stanton",
+"n": "Admin - Stanton Gateway (Pyro)",
+"w": "Stanton Gateway (Pyro system)",
+"s": "Pyro",
 "m": 12000,
-"u": "24/12"
-},
-{
-"n": "Admin - Terra Gateway (Stanton)",
-"w": "Terra Gateway (Stanton system)",
-"s": "Stanton",
-"m": 12000,
-"u": "25/12"
+"u": "27/12"
 },
 {
 "n": "CBD - Central Business District - Lorville",
@@ -338,21 +331,21 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "26/12"
+"u": "24/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
 "w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "24/12"
+"u": "22/12"
 },
 {
 "n": "TDD - Trade and Development Division - Commons - New Babbage",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "25/12"
+"u": "27/12"
 },
 {
 "n": "Admin - Checkmate",
@@ -373,7 +366,7 @@
 "w": "Bloom",
 "s": "Pyro",
 "m": 11000,
-"u": "24/12"
+"u": "26/12"
 },
 {
 "n": "Admin - Pyro Gateway (Nyx)",
@@ -383,6 +376,13 @@
 "u": "26/12"
 },
 {
+"n": "Admin - Pyro Gateway (Stanton)",
+"w": "Pyro Gateway (Stanton system)",
+"s": "Stanton",
+"m": 11000,
+"u": "27/12"
+},
+{
 "n": "Admin - Ruin Station",
 "w": "Terminus",
 "s": "Pyro",
@@ -390,9 +390,9 @@
 "u": "25/12"
 },
 {
-"n": "Admin - Stanton Gateway (Pyro)",
-"w": "Stanton Gateway (Pyro system)",
-"s": "Pyro",
+"n": "Admin - Terra Gateway (Stanton)",
+"w": "Terra Gateway (Stanton system)",
+"s": "Stanton",
 "m": 11000,
 "u": "25/12"
 },
