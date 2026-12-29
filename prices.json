@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "gameVersion": "5.0.0",
 "rmc": [
 {
@@ -14,7 +14,7 @@
 "w": "Terminus",
 "s": "Pyro",
 "m": 7700,
-"u": "27/12"
+"u": "29/12"
 },
 {
 "n": "Admin - Endgame",
@@ -28,14 +28,7 @@
 "w": "Pyro V",
 "s": "Pyro",
 "m": 7700,
-"u": "27/12"
-},
-{
-"n": "Admin - Patch City",
-"w": "Bloom",
-"s": "Pyro",
-"m": 7700,
-"u": "26/12"
+"u": "29/12"
 },
 {
 "n": "Admin - Rat's Nest",
@@ -43,6 +36,13 @@
 "s": "Pyro",
 "m": 7700,
 "u": "24/12"
+},
+{
+"n": "Admin - Rod's Fuel 'N Supplies",
+"w": "Pyro V",
+"s": "Pyro",
+"m": 7700,
+"u": "28/12"
 },
 {
 "n": "Ashland",
@@ -87,18 +87,18 @@
 "u": "20/12"
 },
 {
+"n": "Admin - Patch City",
+"w": "Bloom",
+"s": "Pyro",
+"m": 7500,
+"u": "29/12"
+},
+{
 "n": "Terra Mills Hydrofarm",
 "w": "Cellin",
 "s": "Stanton",
 "m": 7400,
 "u": "27/12"
-},
-{
-"n": "Admin - Rod's Fuel 'N Supplies",
-"w": "Pyro V",
-"s": "Pyro",
-"m": 7300,
-"u": "25/12"
 },
 {
 "n": "Admin - GrimHEX",
@@ -108,18 +108,18 @@
 "u": "28/12"
 },
 {
+"n": "Admin - Ruin Station",
+"w": "Terminus",
+"s": "Pyro",
+"m": 7200,
+"u": "29/12"
+},
+{
 "n": "Admin - Pyro Gateway (Nyx)",
 "w": "Pyro Gateway (Nyx system)",
 "s": "Nyx",
 "m": 7100,
-"u": "28/12"
-},
-{
-"n": "Admin - Ruin Station",
-"w": "Terminus",
-"s": "Pyro",
-"m": 7100,
-"u": "25/12"
+"u": "29/12"
 },
 {
 "n": "TDD - Trade and Development Division - Cloudview Center - Orison",
@@ -133,7 +133,7 @@
 "w": "Wala",
 "s": "Stanton",
 "m": 6400,
-"u": "20/12"
+"u": "29/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
@@ -194,8 +194,8 @@
 ],
 "cm": [
 {
-"n": "Admin - CRU-L4",
-"w": "Crusader",
+"n": "Admin - Everus Harbor",
+"w": "Hurston",
 "s": "Stanton",
 "m": 13000,
 "u": "28/12"
@@ -219,7 +219,7 @@
 "w": "ArcCorp",
 "s": "Stanton",
 "m": 12000,
-"u": "28/12"
+"u": "29/12"
 },
 {
 "n": "Admin - ARC-L3",
@@ -236,11 +236,11 @@
 "u": "28/12"
 },
 {
-"n": "Admin - Everus Harbor",
-"w": "Hurston",
+"n": "Admin - CRU-L4",
+"w": "Crusader",
 "s": "Stanton",
 "m": 12000,
-"u": "27/12"
+"u": "29/12"
 },
 {
 "n": "Admin - HUR-L1",
@@ -261,14 +261,14 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "24/12"
+"u": "29/12"
 },
 {
 "n": "Admin - MIC-L2",
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "27/12"
+"u": "29/12"
 },
 {
 "n": "Admin - MIC-L4",
@@ -282,7 +282,7 @@
 "w": "MicroTech",
 "s": "Stanton",
 "m": 12000,
-"u": "27/12"
+"u": "28/12"
 },
 {
 "n": "Admin - Megumi Refueling",
@@ -296,7 +296,7 @@
 "w": "Pyro Gateway (Stanton system)",
 "s": "Stanton",
 "m": 12000,
-"u": "28/12"
+"u": "29/12"
 },
 {
 "n": "Admin - Stanton Gateway (Pyro)",
@@ -394,7 +394,7 @@
 "w": "Terminus",
 "s": "Pyro",
 "m": 11000,
-"u": "25/12"
+"u": "29/12"
 },
 {
 "n": "Reclamation and Disposal Orinth",
